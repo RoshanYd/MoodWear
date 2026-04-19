@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+body {
+  background-color: #FFF8DC;
+  color: #674846;
+}
